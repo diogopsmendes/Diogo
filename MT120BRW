@@ -1,0 +1,16 @@
+/*/{Protheus.doc} User Function MT120BRW
+    Adiciona botão no pedido de compra
+    @type User Function
+    @author Diogo Mendes
+    @since 27/03/2024
+    @version 1.0
+    /*/
+User Function MT120BRW()
+
+aAdd( aRotina, { "PP - Imp pedido", "U_xMATR110", 4, 0, 4 } )
+//Inclusão melhoria compras  email "Melhorias do Compras - RETORNO TESTES"
+aAdd( aRotina, { "Importação de Pedido", "U_UCOMA001()", 0, 3 } )
+//Inclusão melhoria compras  para atualização de pedidos JDPRISM
+aAdd( aRotina, { "Atualiza Ped. Jdprism", "U_XATUJDPRISM()", 0, 3 } )
+
+Return Nil  
